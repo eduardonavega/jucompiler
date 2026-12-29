@@ -1,0 +1,1 @@
+class T { public static boolean even(int x) { if(x==0) return true; return odd(x-1); } public static boolean odd(int x) { if(x==0) return false; return even(x-1); } public static void main(String[] args) { System.out.print(even(12)); System.out.print(odd(12)); } }

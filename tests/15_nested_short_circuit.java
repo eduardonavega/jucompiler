@@ -1,0 +1,1 @@
+class T {  public static void main(String[] args) { int a; a=0; System.out.print((false || true) && (true || ((a=1)==1))); System.out.print(a); System.out.print((false && true) || (false || ((a=2)==2))); System.out.print(a); } }

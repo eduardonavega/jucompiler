@@ -1,0 +1,1 @@
+class T {  public static void main(String[] args) { System.out.print(1_2.5e-1); System.out.print(","); System.out.print(.5); System.out.print(","); System.out.print(1.); System.out.print(","); System.out.print(0e9999); } }

@@ -1,0 +1,1 @@
+class T {  public static void main(String[] args) { if(true) {} else {} while(false) ; System.out.print("ok"); } }

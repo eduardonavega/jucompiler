@@ -1,0 +1,1 @@
+class T {  public static void main(String[] args) { System.out.print(true ^ false); System.out.print(false ^ false); System.out.print(7 ^ 3); } }

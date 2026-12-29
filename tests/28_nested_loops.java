@@ -1,0 +1,1 @@
+class T {  public static void main(String[] args) { int i,j,s; i=0; s=0; while(i<4) { j=0; while(j<3) { s=s+i+j; j=j+1; } i=i+1; } System.out.print(s); } }

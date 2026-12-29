@@ -1,0 +1,1 @@
+class T { public static int hits; public static boolean bump() { hits=hits+1; return true; } public static void main(String[] args) { int i; i=0; while(i<5 && bump()) { i=i+1; } System.out.print(i); System.out.print(hits); } }

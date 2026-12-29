@@ -1,0 +1,1 @@
+class T { public static int f(String[] a) { return g(a) + a.length; } public static int g(String[] a) { return Integer.parseInt(a[0]); } public static void main(String[] args) { System.out.print(f(args)); } }

@@ -1,0 +1,1 @@
+class T { public static int f(boolean b) { if(b) return 1; else return 2; System.out.print("unreachable"); } public static void main(String[] args) { System.out.print(f(true)); System.out.print(f(false)); } }

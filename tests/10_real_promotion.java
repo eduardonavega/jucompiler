@@ -1,0 +1,1 @@
+class T {  public static void main(String[] args) { double d; d = 3; System.out.print(d / 2); System.out.print(","); System.out.print(5.5 % 2); } }

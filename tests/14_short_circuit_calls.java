@@ -1,0 +1,1 @@
+class T { public static int hits; public static boolean hit() { hits = hits + 1; return true; } public static void main(String[] args) { System.out.print(false && hit()); System.out.print(true || hit()); System.out.print(true && hit()); System.out.print(false || hit()); System.out.print(hits); } }

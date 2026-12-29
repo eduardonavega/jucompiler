@@ -1,0 +1,1 @@
+class T {  public static void main(String[] args) { System.out.print("aspas:\" barra:\\ tab:\t CR:\r FF:\f fim\nOlá"); } }

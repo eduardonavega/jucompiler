@@ -1,0 +1,1 @@
+class T {  public static void main(String[] args) { int a,b; a=b=5; System.out.print(a); System.out.print(b); double d; d=a=3; System.out.print(d); } }

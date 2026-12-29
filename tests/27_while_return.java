@@ -1,0 +1,1 @@
+class T { public static int f(int x) { while(x>0) { if(x==3) return x; x=x-1; } return 0; } public static void main(String[] args) { System.out.print(f(10)); } }
